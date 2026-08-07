@@ -21,6 +21,7 @@ public class NumberGuessingGame {
                 System.out.println("Too high!");
             } else {
                 System.out.println("Correct! You guessed it in " + attempts + " attempts.");
+                scanner.close();
                 break;
             }
         }
