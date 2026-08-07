@@ -41,6 +41,7 @@ public class ATM {
                     break;
                 case 4:
                     System.out.println("Thank you for using the ATM.");
+                    scanner.close();
                     return;
                 default:
                     System.out.println("Invalid option. Please try again.");
