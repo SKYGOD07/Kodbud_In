@@ -73,6 +73,7 @@ public class LibraryManager {
                     break;
                 case 5:
                     System.out.println("Exiting System...");
+                    scanner.close();
                     return;
                 default:
                     System.out.println("Invalid option.");
