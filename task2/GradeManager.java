@@ -33,5 +33,6 @@ public class GradeManager {
         System.out.println("Name: " + name);
         System.out.println("Average Marks: " + String.format("%.2f", average));
         System.out.println("Grade: " + grade);
+        scanner.close();
     }
 }
