@@ -24,5 +24,6 @@ public class LoginSystem {
         } else {
             System.out.println("Login failed! Invalid username or password.");
         }
+        scanner.close();
     }
 }
